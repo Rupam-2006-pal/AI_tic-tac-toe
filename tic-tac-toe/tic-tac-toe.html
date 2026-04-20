@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="tic-tac-toe.css">
+    <title>tic-tac-toe</title>
+</head>
+<body >
+    <div id="wholeContainer">
+        <label for="mode"><b>Select mode</b></label>
+        <select name="mode" id="mode">
+            <option value="player v/s computer">Player v/s Computer</option>
+            <option value="player v/s player">Player v/s Player</option>
+        </select>
+        <h3>TIC-TAC-TOE Game</h3>
+        <div id="playBoardContainer">
+            <div class="playBox" id="1"></div>
+            <div class="playBox" id="2"></div>
+            <div class="playBox" id="3"></div>
+            <div class="playBox" id="4"></div>
+            <div class="playBox" id="5"></div>
+            <div class="playBox" id="6"></div>
+            <div class="playBox" id="7"></div>
+            <div class="playBox" id="8"></div>
+            <div class="playBox" id="9"></div>
+        </div>
+        <div id="totalScoreContainer">
+            <div id="O'sScoreContainer" class="scoreContainer">
+                <div id="OScore" class="countScore"></div>
+                <p id="scoreOf_O">Computer's (<b>O</b>) Score</p>
+            </div>
+            <div id="X'sScoreContainer" class="scoreContainer">
+                <div id="XScore" class="countScore"></div>
+                <p id="scoreOf_X">Your (<b>X</b>) Score</p>
+            </div>
+        </div>
+        <div id="resultContainer">----------</div>
+        <button id="resetBtn">Reset</button>
+
+        <div id="signature">
+            ~ Developed by <b>Rupam Pal</b>
+            <img id="profile_picture" src="./my_profile_picture.jpeg" alt="profile_picture">
+        </div>
+    </div>
+    <script src="tic-tac-toe.js"></script>
+</body>
+</html>

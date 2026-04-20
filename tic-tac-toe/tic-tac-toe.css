@@ -1,0 +1,174 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body Styling */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f0f0f0, #dfe9f3);
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Game Container */
+  #wholeContainer {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    position: relative;
+    width: 400px;
+  }
+
+  /* Mode Selector - Top Left */
+  label[for="mode"] {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 12px;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  select#mode {
+    position: absolute;
+    top: 32px;
+    left: 15px;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f5f5f5;
+    font-size: 12px;
+    cursor: pointer;
+    color: #333;
+  }
+
+  select#mode:hover {
+    border-color: #bbb;
+    background-color: #f0f0f0;
+  }
+  
+  /* Game Title */
+  h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+  }
+  
+  /* Board Grid */
+  #playBoardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  /* Individual Cells */
+  .playBox {
+    width: 80px;
+    height: 80px;
+    background-color: #fafafa;
+    border: 2px solid #ccc;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 1s;
+    font-size: 60px;
+    /* transition: opacity 0.3s; */
+  }
+  
+  .playBox:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Score Container */
+  #totalScoreContainer {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+  }
+  
+  .scoreContainer {
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 10px;
+    width: 45%;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .countScore {
+    font-weight: bold;
+    font-size: 20px;
+    color: #444;
+  }
+  
+  /* Result Message */
+  #resultContainer {
+    margin-top: 10px; 
+    color: crimson;
+    font-weight: 700;
+    font-size: 25px;
+  }
+
+  body div button {
+    margin: 10px;
+    background-color: rgb(154, 253, 4);
+    font-size: 20px;
+    width: 100px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px;
+    cursor: pointer;
+  }
+
+  body div button:hover {
+    color: red;
+  }
+
+  .winning-line {
+    position: absolute;
+    height: 3px;
+    background-color: yellow;
+    border: 1px solid red;
+    transform-origin: left center;
+    border-radius: 10px;
+  }
+
+  /* Signature */
+  #signature {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 12px;
+    color: #888;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  #signature b {
+    color: #333;
+  }
+
+  /* Profile Picture */
+  #profile_picture {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    object-fit: cover;
+    display: block;
+  }
+  
